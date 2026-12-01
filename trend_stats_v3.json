@@ -1,5 +1,5 @@
 {
-  "updated_session": "2026-11-30",
+  "updated_session": "2026-12-01",
   "rule": "trend_v1",
   "rule_params": {
     "stop_pct": 0.07,
@@ -10,18 +10,18 @@
   },
   "entry": "next_open",
   "closed": {
-    "n": 6,
-    "win_rate": 0.167,
-    "avg_return": -0.0452,
+    "n": 7,
+    "win_rate": 0.143,
+    "avg_return": -0.049,
     "avg_win": 0.0885,
     "avg_loss": -0.0719,
-    "avg_hold_days": 4.3,
+    "avg_hold_days": 4.0,
     "outcomes": {
-      "stop": 0.833,
-      "trail": 0.167
+      "stop": 0.857,
+      "trail": 0.143
     }
   },
-  "n_open": 7,
+  "n_open": 6,
   "closed_trades": [
     {
       "ticker": "AVAV",
@@ -138,6 +138,26 @@
       "action": "closed",
       "action_text": "규칙상 청산 완료",
       "exit_date": "2026-11-20",
+      "exit_reason": "stop",
+      "exit_reason_text": "손절",
+      "return_pct": -7.19,
+      "days_held": 2
+    },
+    {
+      "ticker": "QCOM",
+      "signal_date": "2026-11-27",
+      "signal_close": 179.27,
+      "prob": 0.733,
+      "combined": 56,
+      "entry_date": "2026-11-30",
+      "entry_price": 181.64,
+      "rule": "trend_v1",
+      "partial_done": false,
+      "partial_date": null,
+      "max_gain_pct": -0.1,
+      "action": "closed",
+      "action_text": "규칙상 청산 완료",
+      "exit_date": "2026-12-01",
       "exit_reason": "stop",
       "exit_reason_text": "손절",
       "return_pct": -7.19,
