@@ -1,5 +1,5 @@
 {
-  "updated_session": "2026-12-01",
+  "updated_session": "2026-12-02",
   "rule": "trend_v1",
   "rule_params": {
     "stop_pct": 0.07,
@@ -21,7 +21,7 @@
       "trail": 0.143
     }
   },
-  "n_open": 6,
+  "n_open": 9,
   "closed_trades": [
     {
       "ticker": "AVAV",
