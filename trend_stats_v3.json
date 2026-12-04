@@ -1,5 +1,5 @@
 {
-  "updated_session": "2026-12-03",
+  "updated_session": "2026-12-04",
   "rule": "trend_v1",
   "rule_params": {
     "stop_pct": 0.07,
@@ -10,18 +10,18 @@
   },
   "entry": "next_open",
   "closed": {
-    "n": 9,
-    "win_rate": 0.111,
-    "avg_return": -0.0541,
+    "n": 10,
+    "win_rate": 0.1,
+    "avg_return": -0.0559,
     "avg_win": 0.0885,
     "avg_loss": -0.0719,
-    "avg_hold_days": 3.6,
+    "avg_hold_days": 3.4,
     "outcomes": {
-      "stop": 0.889,
-      "trail": 0.111
+      "stop": 0.9,
+      "trail": 0.1
     }
   },
-  "n_open": 9,
+  "n_open": 11,
   "closed_trades": [
     {
       "ticker": "AVAV",
@@ -198,6 +198,26 @@
       "action": "closed",
       "action_text": "규칙상 청산 완료",
       "exit_date": "2026-12-03",
+      "exit_reason": "stop",
+      "exit_reason_text": "손절",
+      "return_pct": -7.19,
+      "days_held": 2
+    },
+    {
+      "ticker": "DDOG",
+      "signal_date": "2026-12-02",
+      "signal_close": 188.0,
+      "prob": 0.575,
+      "combined": 50,
+      "entry_date": "2026-12-03",
+      "entry_price": 192.91,
+      "rule": "trend_v1",
+      "partial_done": false,
+      "partial_date": null,
+      "max_gain_pct": 3.1,
+      "action": "closed",
+      "action_text": "규칙상 청산 완료",
+      "exit_date": "2026-12-04",
       "exit_reason": "stop",
       "exit_reason_text": "손절",
       "return_pct": -7.19,
