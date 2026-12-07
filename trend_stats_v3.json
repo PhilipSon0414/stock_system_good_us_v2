@@ -1,5 +1,5 @@
 {
-  "updated_session": "2026-12-04",
+  "updated_session": "2026-12-07",
   "rule": "trend_v1",
   "rule_params": {
     "stop_pct": 0.07,
@@ -10,15 +10,15 @@
   },
   "entry": "next_open",
   "closed": {
-    "n": 10,
-    "win_rate": 0.1,
-    "avg_return": -0.0559,
+    "n": 11,
+    "win_rate": 0.091,
+    "avg_return": -0.0573,
     "avg_win": 0.0885,
     "avg_loss": -0.0719,
-    "avg_hold_days": 3.4,
+    "avg_hold_days": 3.7,
     "outcomes": {
-      "stop": 0.9,
-      "trail": 0.1
+      "stop": 0.909,
+      "trail": 0.091
     }
   },
   "n_open": 11,
@@ -142,6 +142,26 @@
       "exit_reason_text": "손절",
       "return_pct": -7.19,
       "days_held": 2
+    },
+    {
+      "ticker": "TSLA",
+      "signal_date": "2026-11-25",
+      "signal_close": 380.14,
+      "prob": 0.713,
+      "combined": 56,
+      "entry_date": "2026-11-27",
+      "entry_price": 391.73,
+      "rule": "trend_v1",
+      "partial_done": false,
+      "partial_date": null,
+      "max_gain_pct": 9.9,
+      "action": "closed",
+      "action_text": "규칙상 청산 완료",
+      "exit_date": "2026-12-07",
+      "exit_reason": "stop",
+      "exit_reason_text": "손절",
+      "return_pct": -7.19,
+      "days_held": 7
     },
     {
       "ticker": "QCOM",
