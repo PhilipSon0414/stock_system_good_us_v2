@@ -1,5 +1,5 @@
 {
-  "updated_session": "2026-12-11",
+  "updated_session": "2026-12-14",
   "rule": "trend_v1",
   "rule_params": {
     "stop_pct": 0.07,
@@ -10,18 +10,18 @@
   },
   "entry": "next_open",
   "closed": {
-    "n": 15,
-    "win_rate": 0.133,
-    "avg_return": -0.0483,
+    "n": 17,
+    "win_rate": 0.118,
+    "avg_return": -0.0511,
     "avg_win": 0.1063,
     "avg_loss": -0.0721,
-    "avg_hold_days": 5.0,
+    "avg_hold_days": 4.7,
     "outcomes": {
-      "stop": 0.867,
-      "trail": 0.133
+      "stop": 0.882,
+      "trail": 0.118
     }
   },
-  "n_open": 11,
+  "n_open": 10,
   "closed_trades": [
     {
       "ticker": "AVAV",
@@ -264,6 +264,26 @@
       "days_held": 2
     },
     {
+      "ticker": "DDOG",
+      "signal_date": "2026-12-02",
+      "signal_close": 188.0,
+      "prob": 0.575,
+      "combined": 50,
+      "entry_date": "2026-12-03",
+      "entry_price": 192.91,
+      "rule": "trend_v1",
+      "partial_done": false,
+      "partial_date": null,
+      "max_gain_pct": 3.1,
+      "action": "closed",
+      "action_text": "규칙상 청산 완료",
+      "exit_date": "2026-12-04",
+      "exit_reason": "stop",
+      "exit_reason_text": "손절",
+      "return_pct": -7.19,
+      "days_held": 2
+    },
+    {
       "ticker": "QCOM",
       "signal_date": "2026-12-03",
       "signal_close": 169.03,
@@ -282,6 +302,26 @@
       "exit_reason_text": "손절",
       "return_pct": -7.19,
       "days_held": 6
+    },
+    {
+      "ticker": "DDOG",
+      "signal_date": "2026-12-08",
+      "signal_close": 188.88,
+      "prob": 0.72,
+      "combined": 58,
+      "entry_date": "2026-12-09",
+      "entry_price": 186.87,
+      "rule": "trend_v1",
+      "partial_done": false,
+      "partial_date": null,
+      "max_gain_pct": 1.3,
+      "action": "closed",
+      "action_text": "규칙상 청산 완료",
+      "exit_date": "2026-12-11",
+      "exit_reason": "stop",
+      "exit_reason_text": "손절",
+      "return_pct": -7.19,
+      "days_held": 3
     },
     {
       "ticker": "ESTC",
