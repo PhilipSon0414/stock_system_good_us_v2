@@ -1,5 +1,5 @@
 {
-  "updated_session": "2026-12-15",
+  "updated_session": "2026-12-16",
   "rule": "trend_v1",
   "rule_params": {
     "stop_pct": 0.07,
@@ -10,18 +10,18 @@
   },
   "entry": "next_open",
   "closed": {
-    "n": 17,
-    "win_rate": 0.118,
-    "avg_return": -0.0511,
+    "n": 19,
+    "win_rate": 0.105,
+    "avg_return": -0.0533,
     "avg_win": 0.1063,
     "avg_loss": -0.0721,
-    "avg_hold_days": 5.2,
+    "avg_hold_days": 4.8,
     "outcomes": {
-      "stop": 0.882,
-      "trail": 0.118
+      "stop": 0.895,
+      "trail": 0.105
     }
   },
-  "n_open": 10,
+  "n_open": 9,
   "closed_trades": [
     {
       "ticker": "AVAV",
@@ -362,6 +362,46 @@
       "exit_reason_text": "손절",
       "return_pct": -7.5,
       "days_held": 3
+    },
+    {
+      "ticker": "KVYO",
+      "signal_date": "2026-12-09",
+      "signal_close": 23.33,
+      "prob": 0.72,
+      "combined": 60,
+      "entry_date": "2026-12-10",
+      "entry_price": 23.16,
+      "rule": "trend_v1",
+      "partial_done": false,
+      "partial_date": null,
+      "max_gain_pct": 1.4,
+      "action": "closed",
+      "action_text": "규칙상 청산 완료",
+      "exit_date": "2026-12-10",
+      "exit_reason": "stop",
+      "exit_reason_text": "손절",
+      "return_pct": -7.19,
+      "days_held": 1
+    },
+    {
+      "ticker": "RKLB",
+      "signal_date": "2026-12-14",
+      "signal_close": 56.92,
+      "prob": 0.661,
+      "combined": 52,
+      "entry_date": "2026-12-15",
+      "entry_price": 57.21,
+      "rule": "trend_v1",
+      "partial_done": false,
+      "partial_date": null,
+      "max_gain_pct": 6.1,
+      "action": "closed",
+      "action_text": "규칙상 청산 완료",
+      "exit_date": "2026-12-16",
+      "exit_reason": "stop",
+      "exit_reason_text": "손절",
+      "return_pct": -7.19,
+      "days_held": 2
     }
   ]
 }
