@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-30T21:38:53.554744",
+  "updated_at": "2026-12-31T21:36:50.471908",
   "execution_version": "next_open_v1",
   "target": 0.1,
   "primary_horizon": 20,
   "horizons": {
     "10": {
-      "n_evaluated": 834,
-      "hit_rate": 0.387,
-      "avg_end_return": 0.0001,
-      "median_end_return": -0.0051,
-      "avg_max_dd": -0.1062,
+      "n_evaluated": 854,
+      "hit_rate": 0.397,
+      "avg_end_return": 0.0016,
+      "median_end_return": -0.0029,
+      "avg_max_dd": -0.1039,
       "rule": {
-        "win_rate": 0.471,
-        "avg_return": -0.008,
-        "std_return": 0.1051,
+        "win_rate": 0.477,
+        "avg_return": -0.0067,
+        "std_return": 0.1047,
         "target_rate": 0.302,
-        "stop_rate": 0.229,
-        "time_rate": 0.398,
-        "d3_rate": 0.071,
-        "stopped_before_hit": 0.096
+        "stop_rate": 0.224,
+        "time_rate": 0.405,
+        "d3_rate": 0.069,
+        "stopped_before_hit": 0.091
       },
       "buckets": [
         {
@@ -30,23 +30,23 @@
         {
           "prob_min": 0.35,
           "prob_max": 0.5,
-          "n": 102,
-          "hit_rate": 0.098
+          "n": 104,
+          "hit_rate": 0.096
         },
         {
           "prob_min": 0.5,
           "prob_max": 0.65,
-          "n": 216,
-          "hit_rate": 0.264
+          "n": 221,
+          "hit_rate": 0.276
         },
         {
           "prob_min": 0.65,
           "prob_max": 1.01,
-          "n": 505,
-          "hit_rate": 0.507
+          "n": 518,
+          "hit_rate": 0.517
         }
       ],
-      "n_independent": 215,
+      "n_independent": 221,
       "buckets_independent": [
         {
           "prob_min": 0.25,
@@ -57,8 +57,8 @@
         {
           "prob_min": 0.35,
           "prob_max": 0.5,
-          "n": 32,
-          "hit_rate": 0.031
+          "n": 34,
+          "hit_rate": 0.029
         },
         {
           "prob_min": 0.5,
@@ -69,130 +69,130 @@
         {
           "prob_min": 0.65,
           "prob_max": 1.01,
-          "n": 119,
-          "hit_rate": 0.378
+          "n": 123,
+          "hit_rate": 0.39
         }
       ],
       "rule_elite": {
-        "n": 67,
-        "win_rate": 0.478,
-        "avg_return": -0.0032,
-        "std_return": 0.1037
+        "n": 71,
+        "win_rate": 0.493,
+        "avg_return": -0.0017,
+        "std_return": 0.1016
       }
     },
     "20": {
-      "n_evaluated": 558,
-      "hit_rate": 0.48,
-      "avg_end_return": 0.0111,
-      "median_end_return": -0.0052,
-      "avg_max_dd": -0.1416,
+      "n_evaluated": 586,
+      "hit_rate": 0.478,
+      "avg_end_return": 0.0115,
+      "median_end_return": -0.0047,
+      "avg_max_dd": -0.1403,
       "rule": {
-        "win_rate": 0.462,
-        "avg_return": -0.014,
-        "std_return": 0.1167,
-        "target_rate": 0.373,
-        "stop_rate": 0.348,
-        "time_rate": 0.208,
+        "win_rate": 0.454,
+        "avg_return": -0.0152,
+        "std_return": 0.116,
+        "target_rate": 0.363,
+        "stop_rate": 0.346,
+        "time_rate": 0.218,
         "d3_rate": 0.072,
-        "stopped_before_hit": 0.127
+        "stopped_before_hit": 0.136
       },
       "buckets": [
         {
           "prob_min": 0.25,
           "prob_max": 0.35,
-          "n": 10,
+          "n": 11,
           "hit_rate": 0.0
         },
         {
           "prob_min": 0.35,
           "prob_max": 0.5,
-          "n": 72,
-          "hit_rate": 0.236
+          "n": 76,
+          "hit_rate": 0.224
         },
         {
           "prob_min": 0.5,
           "prob_max": 0.65,
-          "n": 142,
-          "hit_rate": 0.366
+          "n": 150,
+          "hit_rate": 0.373
         },
         {
           "prob_min": 0.65,
           "prob_max": 1.01,
-          "n": 334,
-          "hit_rate": 0.596
+          "n": 349,
+          "hit_rate": 0.593
         }
       ],
-      "n_independent": 113,
+      "n_independent": 119,
       "buckets_independent": [
         {
           "prob_min": 0.25,
           "prob_max": 0.35,
-          "n": 5,
+          "n": 6,
           "hit_rate": 0.0
         },
         {
           "prob_min": 0.35,
           "prob_max": 0.5,
-          "n": 18,
-          "hit_rate": 0.222
+          "n": 19,
+          "hit_rate": 0.211
         },
         {
           "prob_min": 0.5,
           "prob_max": 0.65,
-          "n": 29,
-          "hit_rate": 0.241
+          "n": 30,
+          "hit_rate": 0.267
         },
         {
           "prob_min": 0.65,
           "prob_max": 1.01,
-          "n": 61,
-          "hit_rate": 0.361
+          "n": 64,
+          "hit_rate": 0.359
         }
       ],
       "rule_elite": {
-        "n": 31,
-        "win_rate": 0.29,
-        "avg_return": -0.044,
-        "std_return": 0.1005
+        "n": 34,
+        "win_rate": 0.265,
+        "avg_return": -0.0477,
+        "std_return": 0.0982
       }
     }
   },
   "recent": {
     "horizon": 10,
     "n_scans": 10,
-    "n": 276,
-    "from": "2026-12-02",
-    "to": "2026-12-15",
-    "hit_rate": 0.384,
-    "rule_win_rate": 0.536,
-    "rule_avg_return": 0.0082
+    "n": 267,
+    "from": "2026-12-03",
+    "to": "2026-12-16",
+    "hit_rate": 0.438,
+    "rule_win_rate": 0.592,
+    "rule_avg_return": 0.0187
   },
-  "n_evaluated": 558,
-  "overall_hit_rate": 0.48,
+  "n_evaluated": 586,
+  "overall_hit_rate": 0.478,
   "buckets": [
     {
       "prob_min": 0.25,
       "prob_max": 0.35,
-      "n": 10,
+      "n": 11,
       "hit_rate": 0.0
     },
     {
       "prob_min": 0.35,
       "prob_max": 0.5,
-      "n": 72,
-      "hit_rate": 0.236
+      "n": 76,
+      "hit_rate": 0.224
     },
     {
       "prob_min": 0.5,
       "prob_max": 0.65,
-      "n": 142,
-      "hit_rate": 0.366
+      "n": 150,
+      "hit_rate": 0.373
     },
     {
       "prob_min": 0.65,
       "prob_max": 1.01,
-      "n": 334,
-      "hit_rate": 0.596
+      "n": 349,
+      "hit_rate": 0.593
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_session": "2026-12-30",
+  "updated_session": "2026-12-31",
   "rule": "trend_v1",
   "rule_params": {
     "stop_pct": 0.07,
@@ -10,18 +10,18 @@
   },
   "entry": "next_open",
   "closed": {
-    "n": 21,
-    "win_rate": 0.143,
-    "avg_return": -0.0461,
+    "n": 22,
+    "win_rate": 0.136,
+    "avg_return": -0.0473,
     "avg_win": 0.1098,
     "avg_loss": -0.0721,
-    "avg_hold_days": 5.7,
+    "avg_hold_days": 6.1,
     "outcomes": {
-      "stop": 0.857,
-      "trail": 0.143
+      "stop": 0.864,
+      "trail": 0.136
     }
   },
-  "n_open": 18,
+  "n_open": 17,
   "closed_trades": [
     {
       "ticker": "AVAV",
@@ -422,6 +422,26 @@
       "exit_reason_text": "손절",
       "return_pct": -7.19,
       "days_held": 1
+    },
+    {
+      "ticker": "XYZ",
+      "signal_date": "2026-12-09",
+      "signal_close": 77.52,
+      "prob": 0.587,
+      "combined": 51,
+      "entry_date": "2026-12-10",
+      "entry_price": 76.44,
+      "rule": "trend_v1",
+      "partial_done": false,
+      "partial_date": null,
+      "max_gain_pct": 1.2,
+      "action": "closed",
+      "action_text": "규칙상 청산 완료",
+      "exit_date": "2026-12-31",
+      "exit_reason": "stop",
+      "exit_reason_text": "손절",
+      "return_pct": -7.19,
+      "days_held": 15
     },
     {
       "ticker": "RKLB",
